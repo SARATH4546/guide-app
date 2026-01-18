@@ -1,0 +1,7 @@
+# Keystore credentials for signing
+# IMPORTANT: Keep this file secure and never commit to version control!
+
+storePassword=YOUR_KEYSTORE_PASSWORD_HERE
+keyPassword=YOUR_KEY_PASSWORD_HERE
+keyAlias=campus-guide-upload
+storeFile=upload-keystore/campus-guide-upload-keystore.jks

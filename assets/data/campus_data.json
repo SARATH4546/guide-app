@@ -1,0 +1,303 @@
+{
+  "campus": {
+    "name": "Vignan's Institue of Information and Technology ",
+    "code": "VIIT"
+  },
+  "buildings": [
+    {
+      "id": "Main building",
+      "name": "Computer Science Department",
+      "description": "Main building for Computer Science and Engineering programs",
+      "type": "academic",
+      "position": {
+        "x": 200,
+        "y": 200
+      },
+      "qrCode": "CAMPUS:bld_001",
+      "floors": [
+        {
+          "id": "floor_001_1",
+          "level": 1,
+          "buildingId": "bld_001",
+          "rooms": [
+            {
+              "id": "room_001_101",
+              "name": "CSE Lab 1",
+              "number": "CSE-101",
+              "type": "laboratory",
+              "floorId": "floor_001_1",
+              "position": {
+                "x": 180,
+                "y": 200
+              },
+              "qrCode": "CAMPUS:bld_001:ROOM:room_001_101",
+              "description": "Computer Programming Lab with 50 workstations",
+              "capacity": 50
+            },
+            {
+              "id": "room_001_102",
+              "name": "CSE Classroom 1",
+              "number": "CSE-102",
+              "type": "classroom",
+              "floorId": "floor_001_1",
+              "position": {
+                "x": 220,
+                "y": 200
+              },
+              "qrCode": "CAMPUS:bld_001:ROOM:room_001_102",
+              "description": "Large classroom for lectures",
+              "capacity": 80
+            }
+          ]
+        },
+        {
+          "id": "floor_001_2",
+          "level": 2,
+          "buildingId": "bld_001",
+          "rooms": [
+            {
+              "id": "room_001_201",
+              "name": "AI Research Lab",
+              "number": "CSE-201",
+              "type": "laboratory",
+              "floorId": "floor_001_2",
+              "position": {
+                "x": 180,
+                "y": 180
+              },
+              "qrCode": "CAMPUS:bld_001:ROOM:room_001_201",
+              "description": "Artificial Intelligence and Machine Learning Research Lab",
+              "capacity": 30
+            },
+            {
+              "id": "room_001_202",
+              "name": "Faculty Offices",
+              "number": "CSE-202",
+              "type": "office",
+              "floorId": "floor_001_2",
+              "position": {
+                "x": 220,
+                "y": 180
+              },
+              "qrCode": "CAMPUS:bld_001:ROOM:room_001_202",
+              "description": "Computer Science faculty offices",
+              "capacity": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_002",
+      "name": "Central Library",
+      "description": "Main campus library with extensive collection",
+      "type": "library",
+      "position": {
+        "x": 400,
+        "y": 300
+      },
+      "qrCode": "CAMPUS:bld_002",
+      "floors": [
+        {
+          "id": "floor_002_1",
+          "level": 1,
+          "buildingId": "bld_002",
+          "rooms": [
+            {
+              "id": "room_002_101",
+              "name": "Reading Hall",
+              "number": "LIB-101",
+              "type": "library",
+              "floorId": "floor_002_1",
+              "position": {
+                "x": 400,
+                "y": 300
+              },
+              "qrCode": "CAMPUS:bld_002:ROOM:room_002_101",
+              "description": "Main reading hall with 200 seats",
+              "capacity": 200
+            }
+          ]
+        },
+        {
+          "id": "floor_002_2",
+          "level": 2,
+          "buildingId": "bld_002",
+          "rooms": [
+            {
+              "id": "room_002_201",
+              "name": "Digital Library",
+              "number": "LIB-201",
+              "type": "library",
+              "floorId": "floor_002_2",
+              "position": {
+                "x": 400,
+                "y": 280
+              },
+              "qrCode": "CAMPUS:bld_002:ROOM:room_002_201",
+              "description": "Computer lab with digital resources",
+              "capacity": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_003",
+      "name": "Student Cafeteria",
+      "description": "Main dining facility for students",
+      "type": "cafeteria",
+      "position": {
+        "x": 300,
+        "y": 500
+      },
+      "qrCode": "CAMPUS:bld_003",
+      "floors": [
+        {
+          "id": "floor_003_1",
+          "level": 1,
+          "buildingId": "bld_003",
+          "rooms": [
+            {
+              "id": "room_003_101",
+              "name": "Main Dining Hall",
+              "number": "CAF-101",
+              "type": "cafeteria",
+              "floorId": "floor_003_1",
+              "position": {
+                "x": 300,
+                "y": 500
+              },
+              "qrCode": "CAMPUS:bld_003:ROOM:room_003_101",
+              "description": "Large dining area with multiple food counters",
+              "capacity": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_004",
+      "name": "Physics Laboratory Block",
+      "description": "Advanced physics research and teaching labs",
+      "type": "laboratory",
+      "position": {
+        "x": 600,
+        "y": 200
+      },
+      "qrCode": "CAMPUS:bld_004",
+      "floors": [
+        {
+          "id": "floor_004_1",
+          "level": 1,
+          "buildingId": "bld_004",
+          "rooms": [
+            {
+              "id": "room_004_101",
+              "name": "Mechanics Lab",
+              "number": "PHY-101",
+              "type": "laboratory",
+              "floorId": "floor_004_1",
+              "position": {
+                "x": 600,
+                "y": 200
+              },
+              "qrCode": "CAMPUS:bld_004:ROOM:room_004_101",
+              "description": "Classical mechanics experiments",
+              "capacity": 40
+            }
+          ]
+        },
+        {
+          "id": "floor_004_2",
+          "level": 2,
+          "buildingId": "bld_004",
+          "rooms": [
+            {
+              "id": "room_004_201",
+              "name": "Optics Lab",
+              "number": "PHY-201",
+              "type": "laboratory",
+              "floorId": "floor_004_2",
+              "position": {
+                "x": 600,
+                "y": 180
+              },
+              "qrCode": "CAMPUS:bld_004:ROOM:room_004_201",
+              "description": "Optics and photonics laboratory",
+              "capacity": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_005",
+      "name": "Sports Complex",
+      "description": "Indoor and outdoor sports facilities",
+      "type": "sports",
+      "position": {
+        "x": 700,
+        "y": 500
+      },
+      "qrCode": "CAMPUS:bld_005",
+      "floors": [
+        {
+          "id": "floor_005_1",
+          "level": 1,
+          "buildingId": "bld_005",
+          "rooms": [
+            {
+              "id": "room_005_101",
+              "name": "Indoor Stadium",
+              "number": "SPT-101",
+              "type": "other",
+              "floorId": "floor_005_1",
+              "position": {
+                "x": 700,
+                "y": 500
+              },
+              "qrCode": "CAMPUS:bld_005:ROOM:room_005_101",
+              "description": "Multi-purpose indoor sports arena",
+              "capacity": 500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld_006",
+      "name": "Boys Hostel A",
+      "description": "Residential facility for male students",
+      "type": "hostel",
+      "position": {
+        "x": 150,
+        "y": 700
+      },
+      "qrCode": "CAMPUS:bld_006",
+      "floors": [
+        {
+          "id": "floor_006_1",
+          "level": 1,
+          "buildingId": "bld_006",
+          "rooms": [
+            {
+              "id": "room_006_101",
+              "name": "Common Room",
+              "number": "HST-101",
+              "type": "other",
+              "floorId": "floor_006_1",
+              "position": {
+                "x": 150,
+                "y": 700
+              },
+              "qrCode": "CAMPUS:bld_006:ROOM:room_006_101",
+              "description": "Student common area and recreation room",
+              "capacity": 50
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

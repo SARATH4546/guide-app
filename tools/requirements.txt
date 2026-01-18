@@ -1,0 +1,4 @@
+# Requirements for QR Code Generator
+
+qrcode[pil]==7.4.2
+Pillow==10.1.0

@@ -1,0 +1,62 @@
+name: campus_guide
+description: A production-ready campus navigation mobile app with QR code support and offline-first capabilities.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  
+  # QR Code Scanning
+  mobile_scanner: ^3.5.5
+  
+  # QR Code Generation
+  qr_flutter: ^4.1.0
+  
+  # Navigation & Routing
+  go_router: ^12.1.3
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+  
+  # Utilities
+  uuid: ^4.2.2
+  intl: ^0.18.1
+  collection: ^1.18.0
+  
+  # Network (Optional - for backend sync)
+  http: ^1.1.2
+  connectivity_plus: ^5.0.2
+  
+  # Permissions
+  permission_handler: ^11.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/maps/
+    - assets/icons/
+    - assets/data/
+    - assets/images/
+
